@@ -1,0 +1,39 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+  <rect width="900" height="430" rx="12" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="428" rx="12" fill="none" stroke="#49483e"/>
+  
+  <circle cx="25" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="45" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="65" cy="24" r="6" fill="#27c93f"/>
+  <text x="450" y="30" fill="#a6a28c" font-family="monospace" font-size="13" text-anchor="middle">~/technical-stack</text>
+  <line x1="1" y1="48" x2="899" y2="48" stroke="#49483e"/>
+
+  <text x="30" y="83" fill="#f8f8f2" font-family="monospace" font-size="19" font-weight="bold">TECHNICAL PROFILE</text>
+  <text x="30" y="105" fill="#75715e" font-family="monospace" font-size="12">Tools, languages and technologies I work with</text>
+
+  <text x="30" y="148" fill="#f92672" font-family="monospace" font-size="13">01 / PROGRAMMING &amp; QUERY LANGUAGES</text>
+  <text x="45" y="181" fill="#f8f8f2" font-family="monospace" font-size="14">Python</text>
+  <text x="190" y="181" fill="#f8f8f2" font-family="monospace" font-size="14">SQL</text>
+  <text x="310" y="181" fill="#f8f8f2" font-family="monospace" font-size="14">Java</text>
+  <text x="430" y="181" fill="#f8f8f2" font-family="monospace" font-size="14">JavaScript</text>
+  <text x="590" y="181" fill="#f8f8f2" font-family="monospace" font-size="14">TypeScript</text>
+  <text x="755" y="181" fill="#f8f8f2" font-family="monospace" font-size="14">R</text>
+
+  <line x1="30" y1="202" x2="870" y2="202" stroke="#49483e"/>
+  <text x="30" y="232" fill="#a6e22e" font-family="monospace" font-size="13">02 / WEB DEVELOPMENT</text>
+  <text x="45" y="266" fill="#f8f8f2" font-family="monospace" font-size="14">HTML</text>
+  <text x="190" y="266" fill="#f8f8f2" font-family="monospace" font-size="14">CSS</text>
+  <text x="310" y="266" fill="#f8f8f2" font-family="monospace" font-size="14">JavaScript</text>
+
+  <line x1="30" y1="286" x2="870" y2="286" stroke="#49483e"/>
+  <text x="30" y="316" fill="#66d9ef" font-family="monospace" font-size="13">03 / DATA &amp; VISUALIZATION</text>
+  <text x="45" y="350" fill="#f8f8f2" font-family="monospace" font-size="14">Tableau</text>
+  <text x="190" y="350" fill="#f8f8f2" font-family="monospace" font-size="14">Data Analysis</text>
+  <text x="390" y="350" fill="#f8f8f2" font-family="monospace" font-size="14">Data Science</text>
+  <text x="590" y="350" fill="#f8f8f2" font-family="monospace" font-size="14">PostgreSQL</text>
+
+  <line x1="30" y1="370" x2="870" y2="370" stroke="#49483e"/>
+  <text x="30" y="402" fill="#e6db74" font-family="monospace" font-size="12">TOOLS: Git • GitHub • VS Code</text>
+  <text x="870" y="402" fill="#75715e" font-family="monospace" font-size="11" text-anchor="end">END OF PROFILE</text>
+</svg>

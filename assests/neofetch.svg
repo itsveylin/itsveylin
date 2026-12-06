@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 506" width="680" height="506" preserveAspectRatio="xMidYMid meet" xml:space="preserve">
+  <style>
+    .bg { fill: #221f22; rx: 12px; }
+    .header { fill: #2d2a2e; }
+    .terminal-title { fill: #727072; font-family: Consolas, "Fira Code", Monaco, "Courier New", Courier, monospace; font-size: 12px; font-weight: 500; }
+    .ascii-group, .ascii-group text { font-family: Consolas, "Fira Code", Monaco, "Courier New", Courier, monospace; font-size: 10.5px; fill: #ff6188; white-space: pre; }
+    .stats-group, .stats-group text { font-family: Consolas, "Fira Code", Monaco, "Courier New", Courier, monospace; font-size: 12px; white-space: pre; }
+    
+    @keyframes cursorBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .blinking-cursor {
+      animation: cursorBlink 0.9s step-start infinite;
+      font-weight: bold;
+    }
+  
+    
+    @keyframes asciiLineReveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .ascii-line-anim {
+      opacity: 0;
+      animation: asciiLineReveal 0.16s ease-out forwards;
+    }
+    
+    @keyframes typewriterWipe {
+      0% { transform: scaleX(1); }
+      100% { transform: scaleX(0); }
+    }
+    .tw-mask {
+      transform-box: fill-box;
+      transform-origin: right center;
+      animation-name: typewriterWipe;
+      animation-duration: 0.28s;
+      animation-fill-mode: forwards;
+      will-change: transform;
+    }
+    
+  
+  </style>
+
+  <!-- Terminal Window Background -->
+  <rect width="680" height="506" class="bg" rx="12" stroke="#30363d" stroke-width="1" />
+  
+  <!-- Terminal Header Bar -->
+  <path d="M 0 12 Q 0 0 12 0 L 668 0 Q 680 0 680 12 L 680 36 L 0 36 Z" class="header" />
+  
+  <!-- Window Control Buttons (Red, Yellow, Green) -->
+  <circle cx="20" cy="18" r="6" fill="#ff6188" />
+  <circle cx="38" cy="18" r="6" fill="#ffd866" />
+  <circle cx="56" cy="18" r="6" fill="#a9dc76" />
+  
+  <text x="340.0" y="22" text-anchor="middle" class="terminal-title">README.md</text>
+
+  <!-- Code / Text Area -->
+  <g class="ascii-group">
+    <text x="24" y="81.7" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.016s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/-------\</text>
+    <text x="24" y="94.5" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.032s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/--/Mhhhhh-|---\</text>
+    <text x="24" y="107.4" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.048s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//-/aohhhhhhhhhh|-\</text>
+    <text x="24" y="120.2" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.064s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//aaaohhhhhhhhhhhhh\\\</text>
+    <text x="24" y="133.0" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.080s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//aah&amp;a-hhhhhhhhhhhhhh\</text>
+    <text x="24" y="145.8" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.096s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//a/$/-|-\\-hhhhhhhhhh|\\</text>
+    <text x="24" y="158.6" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.112s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//*M/|/&#160;|$$$|/*-hhhhhhhh@\\</text>
+    <text x="24" y="171.4" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.128s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;//kp|$|&#160;&#160;|---/[|$8hhhhhhh8\|</text>
+    <text x="24" y="184.2" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.144s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;///p|Bh|\///--\\---\%\hhhW88|</text>
+    <text x="24" y="197.0" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.160s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;|8|w|oh|/-/&#160;&#160;&#160;&#160;\--||B$\-8888||</text>
+    <text x="24" y="209.8" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.176s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;\|z\Wa|\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;///|$$%8888/</text>
+    <text x="24" y="222.6" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.192s;">|-------//\--Om-\----\-/--haB%&amp;W8//-/</text>
+    <text x="24" y="235.5" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.208s;">&#160;\8-\---/-------8o#8|\//bkh%q8&amp;%8|/</text>
+    <text x="24" y="248.3" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.224s;">&#160;\\88oWk%88888888888\---B8%B8%%B\||</text>
+    <text x="24" y="261.1" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.240s;">&#160;&#160;\\88Wo8888888888888&amp;$//aa*\$Ma\%\</text>
+    <text x="24" y="273.9" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.256s;">&#160;&#160;|\\8%8888888888888/---\aaha\Bha|\\</text>
+    <text x="24" y="286.7" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.272s;">&#160;&#160;|||\88888888888888|&#160;&#160;&#160;|Waoaaaaa///</text>
+    <text x="24" y="299.5" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.288s;">&#160;&#160;&#160;\-\\8888888888888\\&#160;///-----a--/</text>
+    <text x="24" y="312.3" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.304s;">&#160;&#160;&#160;\------------------B|--------/</text>
+    <text x="24" y="325.1" xml:space="preserve" class="ascii-line-anim" style="animation-delay: 0.320s;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;--</text>
+  </g>
+  <g class="stats-group">
+    <text x="283.4" y="70.2" xml:space="preserve"><tspan fill="#ffd866" font-weight="bold" font-size="14px">veylin@github</tspan><tspan class="blinking-cursor" fill="#ffd866">&#160;_</tspan></text>
+    <text x="283.4" y="86.4" fill="#727072" xml:space="preserve">-------------------</text>
+    <text x="283.4" y="102.6" xml:space="preserve"><tspan fill="#727072">-&#160;</tspan><tspan fill="#ffd866" font-weight="bold">IDENTITY&#160;</tspan><tspan fill="#727072">----------------------------------</tspan></text>
+    <text x="283.4" y="135.0" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Name:</tspan><tspan fill="#727072">&#160;.........</tspan><tspan fill="#a9dc76">&#160;Veylin</tspan></text>
+    <text x="283.4" y="151.2" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Role:</tspan><tspan fill="#727072">&#160;.........</tspan><tspan fill="#a9dc76">&#160;Developer&#160;in&#160;Progress</tspan></text>
+    <text x="283.4" y="167.4" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Focus:</tspan><tspan fill="#727072">&#160;........</tspan><tspan fill="#a9dc76">&#160;Software&#160;Engineering</tspan></text>
+    <text x="283.4" y="183.6" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Education:</tspan><tspan fill="#727072">&#160;....</tspan><tspan fill="#a9dc76">&#160;BCA,&#160;Data&#160;Science</tspan></text>
+    <text x="283.4" y="199.8" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Location:</tspan><tspan fill="#727072">&#160;.....</tspan><tspan fill="#a9dc76">&#160;INDIA</tspan></text>
+    <text x="283.4" y="232.2" xml:space="preserve"><tspan fill="#727072">-&#160;</tspan><tspan fill="#ffd866" font-weight="bold">TECHNICAL&#160;PROFILE&#160;</tspan><tspan fill="#727072">-------------------------</tspan></text>
+    <text x="283.4" y="264.6" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Languages:</tspan><tspan fill="#727072">&#160;....</tspan><tspan fill="#a9dc76">&#160;TypeScript,&#160;Python,&#160;SQL</tspan></text>
+    <text x="283.4" y="280.8" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Frontend:</tspan><tspan fill="#727072">&#160;.....</tspan><tspan fill="#a9dc76">&#160;HTML,&#160;CSS,&#160;JavaScript</tspan></text>
+    <text x="283.4" y="297.0" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Backend:</tspan><tspan fill="#727072">&#160;......</tspan><tspan fill="#a9dc76">&#160;Python,&#160;PostgreSQL</tspan></text>
+    <text x="283.4" y="313.2" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Tools:</tspan><tspan fill="#727072">&#160;........</tspan><tspan fill="#a9dc76">&#160;Git,&#160;GitHub,&#160;VS&#160;Code</tspan></text>
+    <text x="283.4" y="345.6" xml:space="preserve"><tspan fill="#727072">-&#160;</tspan><tspan fill="#ffd866" font-weight="bold">CURRENTLY&#160;BUILDING&#160;</tspan><tspan fill="#727072">------------------------</tspan></text>
+    <text x="283.4" y="378.0" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Pulse:</tspan><tspan fill="#727072">&#160;........</tspan><tspan fill="#a9dc76">&#160;AI&#160;Study&#160;Companion</tspan></text>
+    <text x="283.4" y="394.2" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Astera:</tspan><tspan fill="#727072">&#160;.......</tspan><tspan fill="#a9dc76">&#160;Financial&#160;PLanner</tspan></text>
+    <text x="283.4" y="410.4" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Life&#160;OS:</tspan><tspan fill="#727072">&#160;......</tspan><tspan fill="#a9dc76">&#160;Personal&#160;Operating&#160;System</tspan></text>
+    <text x="283.4" y="442.8" xml:space="preserve"><tspan fill="#727072">-&#160;</tspan><tspan fill="#ffd866" font-weight="bold">CONTACT&#160;</tspan><tspan fill="#727072">-----------------------------------</tspan></text>
+    <text x="283.4" y="475.2" xml:space="preserve"><tspan fill="#78dce8" font-weight="600">Discord:</tspan><tspan fill="#727072">&#160;......</tspan><tspan fill="#a9dc76">&#160;its_veylin</tspan></text>
+  </g>
+  <!-- GPU Typewriter Reveal Masks -->
+  <g>
+    <rect x="283.4" y="59.0" width="118" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.050s; animation-timing-function: steps(13, end);" />
+    <rect x="283.4" y="75.2" width="161" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.090s; animation-timing-function: steps(19, end);" />
+    <rect x="283.4" y="91.4" width="348" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.131s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="123.8" width="183" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.212s; animation-timing-function: steps(22, end);" />
+    <rect x="283.4" y="140.0" width="291" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.252s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="156.2" width="284" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.292s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="172.4" width="262" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.333s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="188.6" width="176" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.373s; animation-timing-function: steps(21, end);" />
+    <rect x="283.4" y="221.0" width="348" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.454s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="253.4" width="305" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.535s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="269.6" width="291" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.575s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="285.8" width="269" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.615s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="302.0" width="284" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.656s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="334.4" width="348" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.737s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="366.8" width="269" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.817s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="383.0" width="262" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.858s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="399.2" width="320" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.898s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="431.6" width="348" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 0.979s; animation-timing-function: steps(28, end);" />
+    <rect x="283.4" y="464.0" width="212" height="19" fill="#221f22" class="tw-mask" style="animation-delay: 1.060s; animation-timing-function: steps(26, end);" />
+  </g>
+</svg>
+<p align="center">
+  <img src="./assets/projects.svg"
+       width="100%"
+       alt="Veylin's projects terminal"/>
+</p>

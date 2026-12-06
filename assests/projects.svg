@@ -1,0 +1,134 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="440"
+     viewBox="0 0 900 440">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#272822"/>
+      <stop offset="100%" stop-color="#1e1f1c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="440" rx="12" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="438"
+        rx="12" fill="none" stroke="#49483e"/>
+
+  <!-- Terminal title bar -->
+  <path d="M12 1 H888 Q899 1 899 12 V48 H1 V12 Q1 1 12 1"
+        fill="#383830"/>
+
+  <circle cx="25" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="45" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="65" cy="24" r="6" fill="#27c93f"/>
+
+  <text x="450" y="29"
+        fill="#cfcfc2"
+        font-family="monospace"
+        font-size="13"
+        text-anchor="middle">
+    veylin@github: ~/projects
+  </text>
+
+  <!-- Terminal heading -->
+  <text x="35" y="85" fill="#a6e22e"
+        font-family="monospace" font-size="17"
+        font-weight="bold">
+    $ ls -la ~/projects
+  </text>
+
+  <text x="35" y="111" fill="#75715e"
+        font-family="monospace" font-size="12">
+    total 06 directories
+  </text>
+
+  <!-- Column headers -->
+  <text x="35" y="151" fill="#75715e"
+        font-family="monospace" font-size="12">
+    PERMISSIONS
+  </text>
+  <text x="190" y="151" fill="#75715e"
+        font-family="monospace" font-size="12">
+    PROJECT
+  </text>
+  <text x="490" y="151" fill="#75715e"
+        font-family="monospace" font-size="12">
+    DESCRIPTION
+  </text>
+  <text x="790" y="151" fill="#75715e"
+        font-family="monospace" font-size="12">
+    STATUS
+  </text>
+
+  <path d="M35 164 H865" stroke="#49483e"/>
+
+  <!-- Project 1 -->
+  <text x="35" y="198" fill="#75715e"
+        font-family="monospace" font-size="13">drwxr-xr-x</text>
+  <text x="190" y="198" fill="#66d9ef"
+        font-family="monospace" font-size="14"
+        font-weight="bold">pulse/</text>
+  <text x="490" y="198" fill="#f8f8f2"
+        font-family="monospace" font-size="12">
+    AI Study Companion
+  </text>
+  <text x="790" y="198" fill="#a6e22e"
+        font-family="monospace" font-size="12">ACTIVE</text>
+
+  <!-- Project 2 -->
+  <text x="35" y="245" fill="#75715e"
+        font-family="monospace" font-size="13">drwxr-xr-x</text>
+  <text x="190" y="245" fill="#66d9ef"
+        font-family="monospace" font-size="14"
+        font-weight="bold">astera/</text>
+  <text x="490" y="245" fill="#f8f8f2"
+        font-family="monospace" font-size="12">
+    Personal Wealth Planner
+  </text>
+  <text x="790" y="245" fill="#a6e22e"
+        font-family="monospace" font-size="12">ACTIVE</text>
+
+  <!-- Project 3 -->
+  <text x="35" y="292" fill="#75715e"
+        font-family="monospace" font-size="13">drwxr-xr-x</text>
+  <text x="190" y="292" fill="#66d9ef"
+        font-family="monospace" font-size="14"
+        font-weight="bold">life-os/</text>
+  <text x="490" y="292" fill="#f8f8f2"
+        font-family="monospace" font-size="12">
+    Personal Operating System
+  </text>
+  <text x="790" y="292" fill="#e6db74"
+        font-family="monospace" font-size="12">BUILDING</text>
+
+  <!-- Project 4 -->
+  <text x="35" y="339" fill="#75715e"
+        font-family="monospace" font-size="13">drwxr-xr-x</text>
+  <text x="190" y="339" fill="#66d9ef"
+        font-family="monospace" font-size="14"
+        font-weight="bold">data-lab/</text>
+  <text x="490" y="339" fill="#f8f8f2"
+        font-family="monospace" font-size="12">
+    Data Science Experiments
+  </text>
+  <text x="790" y="339" fill="#e6db74"
+        font-family="monospace" font-size="12">ONGOING</text>
+
+  <!-- Footer -->
+  <path d="M35 365 H865" stroke="#49483e"/>
+
+  <text x="35" y="400" fill="#a6e22e"
+        font-family="monospace" font-size="13">
+    veylin@github
+  </text>
+  <text x="175" y="400" fill="#75715e"
+        font-family="monospace" font-size="13">
+    ~/projects
+  </text>
+  <text x="865" y="400" fill="#f92672"
+        font-family="monospace" font-size="13"
+        text-anchor="end">
+    04 PROJECTS
+  </text>
+
+</svg>
